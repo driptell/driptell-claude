@@ -1,0 +1,25 @@
+{
+  "name": "driptell",
+  "author": {
+    "name": "DripTell",
+    "url": "https://driptell.com"
+  },
+  "version": "0.1.5",
+  "homepage": "https://driptell.com/integrations/mcp",
+  "description": "Manage DripTell conversations, contacts, leads, campaigns, and meetings from chat.",
+  "keywords": [
+    "crm",
+    "leads",
+    "campaigns",
+    "inbox",
+    "whatsapp"
+  ],
+  "displayName": "DripTell",
+  "repository": "https://github.com/driptell/driptell-claude",
+  "license": "Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://driptell.com/privacy-policy",
+  "documentationUrl": "https://github.com/driptell/driptell-claude#connect-your-workspace",
+  "supportUrl": "https://driptell.com/contact",
+  "termsOfServiceUrl": "https://driptell.com/terms-and-conditions"
+}
